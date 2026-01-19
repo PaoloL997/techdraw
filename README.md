@@ -15,7 +15,7 @@ poetry install
 For straightforward questions on technical drawings, you can use TechDraw directly:
 
 ```python
-from src.agent import TechDraw
+from techdraw.agent import TechDraw
 
 # Initialize the agent
 agent = TechDraw()
