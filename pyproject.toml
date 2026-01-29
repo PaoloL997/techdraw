@@ -12,8 +12,12 @@ google-genai = ">=1.57.0,<2.0.0"
 matplotlib = ">=3.10.8,<4.0.0"
 pymupdf = ">=1.26.7,<2.0.0"
 opencv-python = ">=4.12.0.88,<5.0.0.0"
+<<<<<<< HEAD
 pillow = ">=12.0.0,<13.0.0"
 streamlit = "^1.53.1"
+=======
+pillow = ">=10.0.0,<13.0.0"
+>>>>>>> 42af688e8d92c5de349d104226afa6b40088e8fa
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
